@@ -10,13 +10,16 @@ This tutorial will attempt to show you how.
 
 It's highly unlikely that you'll screw anything up on your Windows PC by following these instructions, but as with any new computing endeavor, it's always a good idea to have a system backup, or at least a restore point, just in case.
 
-Also, the author of this software does not condone its use for any illegal activity.  Because of this, the examples in this tutorial reference only ROMs which have been released into the public domain, or which are built-in to the ALU and therefore you, as an ALU owner, already own.
+Also, the author of this software does not condone its use for any illegal activity.  Because of this, the examples in this tutorial reference only ROMs that have been released into the public domain, or that are built in to the ALU, which means that you already own them.
 
 ## The Tutorial
 
 Just to keep things manageable,  this tutorial is broken into sections.  If you follow the steps in order, you should be up and running in no time.
 
 [[ Install and Configure Windows Subsystem for Linux (WSL) ]]
+
 [[ Set Up Your Resource Directories ]]
+
 [[ Build a Single UCE with saucepan ]]
+
 [[ Build a Whole Bunch of UCEs at Once ]]
